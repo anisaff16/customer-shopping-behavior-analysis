@@ -9,10 +9,9 @@ An end-to-end analysis of 99,457 shopping transactions from 10 malls in Istanbul
 ## Dashboard Preview
 
 <!-- Add your screenshots here, for example: -->
-![Overview](https://github.com/anisaff16/customer-shopping-behavior-analysis/blob/main/images/overview.png?raw=true)
-![Demographics](https://github.com/anisaff16/customer-shopping-behavior-analysis/blob/main/images/demographics.png?raw=true)
-![Behavior](https://github.com/anisaff16/customer-shopping-behavior-analysis/blob/main/images/behavior.png?raw=true)
-
+![Behavior](images/behavior.png)
+![Demographics](images/demographics.png)
+![Overview](images/overview.png)
 The dashboard has three pages:
 
 | Page | What it shows |
