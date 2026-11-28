@@ -10,8 +10,6 @@ An end-to-end analysis of 99,457 shopping transactions from 10 malls in Istanbul
 
 <!-- Add your screenshots here, for example: -->
 ![Behavior](images/behavior.png)
-![Demographics](images/demographics.png)
-![Overview](images/overview.png)
 The dashboard has three pages:
 
 | Page | What it shows |
